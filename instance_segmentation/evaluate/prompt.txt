@@ -1,0 +1,1 @@
+Convert this image to a binary mask, where the {np} is converted to pure black and the rest to pure white. If no {np} is visible anywhere in the image, output a completely pure white image with no black pixels at all.

@@ -1,0 +1,10 @@
+torch
+diffusers>=0.30
+transformers
+accelerate
+huggingface-hub
+numpy
+scipy
+Pillow
+tqdm
+pycocotools

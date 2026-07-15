@@ -1,0 +1,1 @@
+Generate a realistic RGB photo that follows the provided grayscale depth map. Preserve the spatial layout and depth ordering. Do not output a depth map. Output a natural color image. Scene description: {caption}

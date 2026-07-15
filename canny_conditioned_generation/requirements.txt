@@ -1,0 +1,17 @@
+# Install torch/torchvision with the CUDA build that matches the cluster first.
+# Example for CUDA 12.4:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# Qwen-Image-Edit currently needs a recent diffusers checkout.
+git+https://github.com/huggingface/diffusers.git
+transformers
+accelerate
+datasets
+kornia
+torchmetrics
+clean-fid
+einops
+numpy
+pillow
+tqdm
+opencv-python

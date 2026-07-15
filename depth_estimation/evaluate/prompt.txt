@@ -1,0 +1,1 @@
+Convert this image into a realistic grayscale depth visualization where each pixel's brightness indicates its distance from the camera. Ensure nearby foreground objects are bright, background areas are dark, and depth changes remain smooth.

@@ -1,0 +1,1 @@
+Edit this image: cover the {expression} with solid red paint (pure red, RGB 255,0,0). Keep every other pixel exactly as in the original.

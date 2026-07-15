@@ -1,0 +1,1 @@
+Convert this image into a high-quality normal map that faithfully represents surface orientation across the scene. Capture both large-scale object geometry and fine-scale structural details through consistent color-coded normal vectors.

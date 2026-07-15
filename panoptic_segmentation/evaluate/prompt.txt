@@ -1,0 +1,3 @@
+Generate a panoptic segmentation map of this photo. Paint every region one solid flat color, everything else pure black — no gradients, no texture, no shading, no outlines, no detail, with sharp clean boundaries between regions.
+Background "stuff" classes — paint each class as a single solid color region covering the whole class: {stuff_list}.
+Countable "thing" objects — paint every object of a class with that class's one color (do NOT give different objects different colors): {things_list}. Where two objects of the same class touch, leave a thin clean black gap between them so each individual instance stays separated.

@@ -1,0 +1,1 @@
+Generate a photorealistic image that exactly matches the following caption and follows the pose of the skeleton in the input image. Place every limb of the person on top of the corresponding coloured bone in the skeleton, do not move the body. Remove the coloured stick figure from the output. Caption: {prompt}.

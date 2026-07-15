@@ -1,0 +1,1 @@
+Generate a photorealistic image that strictly follows this instance layout map. Each distinctly colored region marks one object instance and must keep its exact shape, size and location. Scene description: {caption} Objects present: {objects}.
