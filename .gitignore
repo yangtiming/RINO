@@ -9,3 +9,5 @@ __pycache__/
 
 # Runtime results (regenerated per task; nothing here is tracked)
 */output/
+tasks/*/output/
+demo_output/
